@@ -66,7 +66,7 @@ mergedバイナリを配布する場合は、書き込みオフセットを明�
 
 ## 使ったドングル
 
-![GNPE Pocket-Dongle-S3](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4527038/165b21e6-50cc-4498-a51d-76c6cbe489ef.jpeg)
+![GNPE Pocket-Dongle-S3](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4527038/f080ae40-f73b-438e-abaf-42f25b66f2f3.jpeg)
 
 基板はGNPE Pocket-Dongle-S3（ESP32-S3、フラッシュ16MB／PSRAM 8MB、
 0.96インチ80x160画面）。基板先端の赤い小さいチップがアンテナで、

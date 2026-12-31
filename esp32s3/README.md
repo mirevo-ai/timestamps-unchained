@@ -141,7 +141,7 @@ Confusing the two bricks the boot chain until reflash.
 
 ## The dongle used
 
-![GNPE Pocket-Dongle-S3](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4527038/165b21e6-50cc-4498-a51d-76c6cbe489ef.jpeg)
+![GNPE Pocket-Dongle-S3](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4527038/f080ae40-f73b-438e-abaf-42f25b66f2f3.jpeg)
 
 The board is a GNPE Pocket-Dongle-S3 (ESP32-S3, 16 MB flash / 8 MB PSRAM,
 0.96-inch 80x160 display). The small red chip at the tip of the board is the
