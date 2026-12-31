@@ -139,6 +139,21 @@ If you distribute a merged binary, state the flash offset explicitly
 (merged = flash at `0x0`, then verify); app-only binaries go at `0x10000`.
 Confusing the two bricks the boot chain until reflash.
 
+## The dongle used
+
+![GNPE Pocket-Dongle-S3](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4527038/165b21e6-50cc-4498-a51d-76c6cbe489ef.jpeg)
+
+The board is a GNPE Pocket-Dongle-S3 (ESP32-S3, 16 MB flash / 8 MB PSRAM,
+0.96-inch 80x160 display). The small red chip at the tip of the board is the
+antenna, and it is weak: that is what limited the ranging results above.
+A variant with an external antenna connector would suit ranging better.
+It runs from a mobile battery, shows status on its display, and is cheap.
+
+Buy it here!! (affiliate link):
+<https://s.click.aliexpress.com/e/_c4Vwa4Jj>
+(recommended variant: With-Case No-SD; if sold out:
+<https://s.click.aliexpress.com/e/_c3AyCzHL>)
+
 ## Disclosure
 
 This investigation, the probe firmware and this README were produced with

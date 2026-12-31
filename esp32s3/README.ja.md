@@ -64,6 +64,21 @@ idf.py -p <PORT> flash monitor
 
 mergedバイナリを配布する場合は、書き込みオフセットを明記してください（merged = `0x0` へ書き込み、その後verify）。app単体バイナリは `0x10000` です。この2つを取り違えると、再書き込みするまでブートチェーンが壊れます。
 
+## 使ったドングル
+
+![GNPE Pocket-Dongle-S3](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4527038/165b21e6-50cc-4498-a51d-76c6cbe489ef.jpeg)
+
+基板はGNPE Pocket-Dongle-S3（ESP32-S3、フラッシュ16MB／PSRAM 8MB、
+0.96インチ80x160画面）。基板先端の赤い小さいチップがアンテナで、
+これが弱い。上の測距結果を律速したのはこれ。
+外部アンテナを付けられるバリエーションの方が測距には向く。
+モバイルバッテリーに刺して動かせて、画面で状態表示ができて、何より安い。
+
+ここから買って！！（アフィリエイトリンク）:
+<https://s.click.aliexpress.com/e/_c4Vwa4Jj>
+（お勧めは「With-Case No-SD」。売り切れていたら:
+<https://s.click.aliexpress.com/e/_c3AyCzHL>）
+
 ## 開示
 
 この調査、プローブファームウェア、このREADMEは、AIエージェント（Muse、Meta製）の大幅な支援を受けて作成されました。測定はすべて著者が実機で行いました。これは上流issue #1のC6移植の開示形式に倣ったものです。
